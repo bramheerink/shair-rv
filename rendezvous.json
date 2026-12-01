@@ -12,9 +12,14 @@
       "id": "lynx",
       "host": "lynx.shairapp.net",
       "public_key": "3b8c67a0fd8523397784dd1374b92b09d0a466e8222816eaf5596ac28f2ff9f5"
+    },
+    {
+      "id": "shiba",
+      "host": "shiba.shairapp.net",
+      "public_key": "782ed80bc171fe30d7f442ef87043596bc5d6b96f3f3c9f8a9138afbd962b29b"
     }
   ],
-  "sequence": 1,
-  "expires_at": 1802260063,
-  "signature": "55410376a92692ddaea9942aedb368f3a76612093e8dbdd9c128dd06c59b277f17ad5d88ceab2aa65a82462db4ab04b97942743cf8cc871262c968d65171950d"
+  "sequence": 2,
+  "expires_at": 1803800193,
+  "signature": "98651d85ba4d9f71693389d4b6af4fd5bf7ec2336bf4a5ff39ca06b5a6b6849390eaf9c452f0dd1264fc37004674cc698450c22b3665025a9636c1690fac360d"
 }
